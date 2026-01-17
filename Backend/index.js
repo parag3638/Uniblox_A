@@ -14,6 +14,7 @@ const adminRoutes = require("./routes/admin");
 
 const allowedOrigins = [
     'http://localhost:3000',
+    'https://uniblox-a.vercel.app/',
 ];
 
 function corsOriginDelegate(origin, callback) {
